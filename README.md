@@ -76,4 +76,10 @@
 
 ---
 
+### 🤝 Connect With Me
+
+<p>
+  <a href="https://www.linkedin.com/in/isha-koolwal-347b4029a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
+
 <p align="center"><i>Thanks for visiting! ✨</i></p>

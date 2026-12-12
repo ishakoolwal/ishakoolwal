@@ -9,7 +9,6 @@
 
 ### 🙋‍♀️ About Me
 
-- 💼 Working at **Xebia**
 - 🎓 Graduate of **Poornima University**
 - 📊 I turn raw data into clear insights using **Python, SQL and Excel**
 - ⚙️ Building backend APIs with **FastAPI**
@@ -76,11 +75,5 @@
 </p>
 
 ---
-
-### 🤝 Connect With Me
-
-<p>
-  <a href="https://github.com/ishakoolwal"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-</p>
 
 <p align="center"><i>Thanks for visiting! ✨</i></p>

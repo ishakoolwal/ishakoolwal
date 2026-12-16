@@ -53,11 +53,11 @@
 
 | Project | What it does |
 |---|---|
+| 🤖 [Smart To-Do Agent](https://github.com/ishakoolwal/smart-todo-agent-) | AI agent that manages your tasks from plain-English chat using Claude tool use |
+| 📄 [PDF Chat Assistant](https://github.com/ishakoolwal/pdf-chat-assistant) | Upload a PDF and ask questions about it, answered by Claude from the document |
 | 📈 [Data Science Job Salaries Analysis](https://github.com/ishakoolwal/data-science-job-salaries-analysis) | Analysis of salaries across data science roles using Python |
 | 🛋️ [E-commerce Furniture Analysis](https://github.com/ishakoolwal/ecommerce-furniture-analysis) | Insights from furniture sales data |
 | 📸 [Instagram Influencer Analysis](https://github.com/ishakoolwal/instagram-influencer-analysis) | Exploring influencer reach and engagement data |
-| 🌍 [Economic Data Analysis](https://github.com/ishakoolwal/economic-data-analysis) | Trends and patterns in economic indicators |
-| 💹 [Stock Data Analytics](https://github.com/ishakoolwal/stock_data_analytics) | Analysis of stock market data |
 | 🧾 [Sales Data Analysis (SQL + Excel)](https://github.com/ishakoolwal/SalesDataAnalysis-SQL-Excel) | Sales insights using SQL queries and Excel |
 | 📊 [Sales & Customer Insights Dashboard](https://github.com/ishakoolwal/Sales-CustomerInsightsDashboard) | Dashboard showing sales and customer trends |
 
